@@ -11,12 +11,12 @@
 ## 주요 기술 스택
 - __Visual Studio 2022__ (C++14)
 - HxD (바이너리 검사/편집 도구)
-- libReaper (강사 제공 라이브러리, 시뮬레이션 API)
+- phnt (https://github.com/winsiderss/phnt)
 
 ## 기능 (Features)
 - Windows 사용자 call  원리의 시뮬레이션 구현(교육용)
 - 바이너리 로드/패치 시나리오 생성기(샘플 입력만 사용)
-- libReaper 연동을 통한 인터페이스 호출 시뮬레이션
+- https://github.com/winsiderss/phnt
 - 결과를 HxD 등으로 열어 분석할 수 있는 샘플 바이너리 출력
 - 안전한 샌드박스/테스트 환경에서만 동작하도록 설계
 
