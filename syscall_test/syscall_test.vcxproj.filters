@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="라이브러리 파일">
+      <UniqueIdentifier>{0d17226c-1e2e-45df-a691-072013003035}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="라이브러리 파일\phnt">
+      <UniqueIdentifier>{0b5b3251-17ae-4497-b923-6ff483de8574}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="syscall_test.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" />
+    <None Include="..\phnt\LICENSE">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </None>
+    <None Include="..\phnt\README.md">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="directsyscall.asm">
+      <Filter>소스 파일</Filter>
+    </MASM>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\phnt\CMakeLists.txt">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\phnt\ntbcd.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntdbg.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntexapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntgdi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntimage.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntintsafe.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntioapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntkeapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntldr.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntlpcapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntmisc.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntmmapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntnls.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntobapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntpebteb.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntpfapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntpnpapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntpoapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntpsapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntregapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntrtl.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntsam.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntseapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntsmss.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntstrsafe.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntsxs.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\nttmapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\nttp.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntuser.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntwmi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntwow64.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntxcapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\ntzwapi.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\phnt.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\phnt_ntdef.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\phnt_windows.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\smbios.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\subprocesstag.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\usermgr.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+    <ClInclude Include="..\phnt\winsta.h">
+      <Filter>라이브러리 파일\phnt</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
